@@ -1,0 +1,16 @@
+# Compiled binaries & temporary runner files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.dSYM/
+a.out
+tempCodeRunnerFile.*
+
+# IDE & OS
+.vscode/
+.idea/
+.cache/
+.DS_Store
+Thumbs.db
